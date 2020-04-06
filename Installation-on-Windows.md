@@ -86,23 +86,16 @@ This will also attempt to update IMDB ratings for TV Shows. It utelises the TVDB
 Add this line:
 
 ```batch
-set TVDB_AUTH_STRING=username;1EKANDLAWIIWRWA.4281819;anwfnawnfaiwjfaiwjfaijwfjj
+set TVDB_API_KEY=anwfnawnfaiwjfaiwjfaijwfjj
 ```
-
-We use auth v4 here and it requires the following data in this order seperated with a ';'
-
-1.) Your TVDB username
-
-2.) Your unique [TVDB User Key](https://thetvdb.com/dashboard/account/editinfo)
-
-3.) Your unique [TVDB API Key](https://thetvdb.com/dashboard/account/apikey)
+Get your key here: [TVDB API Key](https://thetvdb.com/dashboard/account/apikey)
 
 So our file looks like this and we use the full functionality of the tool!
 
 ```batch
 set PLEX_DATA_DIR=C:\Users\myntt\Dev\resources\Plex Media Server
 set TMDB_API_KEY=abcefhjijklmnopqrstuvwxyz
-set TVDB_AUTH_STRING=username;1EKANDLAWIIWRWA.4281819;anwfnawnfaiwjfaiwjfaijwfjj
+set TVDB_API_KEY=anwfnawnfaiwjfaiwjfaijwfjj
 java -jar UpdateTool-1.3.jar imdb-docker
 ```
 
