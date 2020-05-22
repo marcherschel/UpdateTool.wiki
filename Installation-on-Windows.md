@@ -104,5 +104,5 @@ java -jar UpdateTool-1.3.9.jar imdb-docker {schedule=12}
 You can either leave the tool running or kill it once you read this as the last line in the console:
 
 ```
-It is now safe to suspend execution if this tool should not run 24/7.
+Invoking next task or going to sleep. It is safe to suspend execution if no other task is being invoked immediately.
 ```
