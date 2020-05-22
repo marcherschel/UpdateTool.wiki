@@ -18,7 +18,7 @@ Java 11 can be downloaded [here](https://adoptopenjdk.net/?variant=openjdk11&jvm
 
 - Latest release can be downloaded [here](https://github.com/mynttt/UpdateTool/releases/latest).
 
-- You need the UpdateTool-XXX.jar. When this tutorial was written it was named UpdateTool-1.3.jar.
+- You need the UpdateTool-XXX.jar. When this tutorial was updated it was named UpdateTool-1.3.9.jar.
 
 ## Running the tool on your system
 
@@ -41,16 +41,16 @@ Set your Plex Media Server folder here (my path here will probably not be Plex p
 [This article helps you to find it as well!](https://support.plex.tv/articles/202915258-where-is-the-plex-media-server-data-directory-located/)
 
 ```batch
-java -jar UpdateTool-1.3.jar imdb-docker
+java -jar UpdateTool-1.3.9.jar imdb-docker {schedule=12}
 ```
 
-This launches the tool! Be aware that UpdateTool-1.3.jar is the version used when this was written. It might be different when you read this in the future and you will have to change the filename!
+This launches the tool! Be aware that UpdateTool-1.3.9.jar is the version used when this was written. It might be different when you read this in the future and you will have to change the filename! The schedule=12 part specifies that the task imdb-docker is repeated every 12h.
 
 So our file looks like this: 
 
 ```batch
 set PLEX_DATA_DIR=C:\Users\myntt\Dev\resources\Plex Media Server
-java -jar UpdateTool-1.3.jar imdb-docker
+java -jar UpdateTool-1.3.9.jar imdb-docker {schedule=12}
 ```
 
 This grants us basic functionality! 
@@ -74,7 +74,7 @@ Our file now looks like this:
 ```batch
 set PLEX_DATA_DIR=C:\Users\myntt\Dev\resources\Plex Media Server
 set TMDB_API_KEY=abcefhjijklmnopqrstuvwxyz
-java -jar UpdateTool-1.3.jar imdb-docker
+java -jar UpdateTool-1.3.9.jar imdb-docker {schedule=12}
 ```
 
 ### 2.) Enable updating also for TV Shows
@@ -96,7 +96,7 @@ So our file looks like this and we use the full functionality of the tool!
 set PLEX_DATA_DIR=C:\Users\myntt\Dev\resources\Plex Media Server
 set TMDB_API_KEY=abcefhjijklmnopqrstuvwxyz
 set TVDB_API_KEY=anwfnawnfaiwjfaiwjfaijwfjj
-java -jar UpdateTool-1.3.jar imdb-docker
+java -jar UpdateTool-1.3.9.jar imdb-docker {schedule=12}
 ```
 
 #### You can then run the tool by clicking your created bat file and it will tell you the status via the console and write a log file as well!
