@@ -1,5 +1,7 @@
 This article will show you how to get this to run on your system (hopefully!).
 
+**If you find this too complicated or inconvenient check out the GUI that is discussed [here](https://github.com/mynttt/UpdateTool#GUI).**
+
 ## Prequesites
 
 #### Check Java
