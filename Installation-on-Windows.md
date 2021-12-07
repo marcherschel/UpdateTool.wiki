@@ -18,7 +18,7 @@ Java 11 can be downloaded [here](https://adoptopenjdk.net/?variant=openjdk11&jvm
 
 1.) You will need to download the latest release and place it somewhere!
 
-- Latest release can be downloaded [here](https://github.com/mynttt/UpdateTool/releases/tag/1.6.3b).
+- Latest release can be downloaded [here](https://github.com/mynttt/UpdateTool/releases/tag/1.6.4).
 
 - You need the UpdateTool-XXX.jar. When this tutorial was updated it was named UpdateTool-1.3.9.jar.
 
