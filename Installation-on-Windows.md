@@ -12,7 +12,7 @@ This article will show you how to get this to run on your system (hopefully!).
 
 - If the version says something like 1.8/1.7/1.6/9/10 or reports the command to not exist we definetly need Java!
 
-Java 11 can be downloaded [here](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)! The installer will take care of everything else.
+Java 11+ can be downloaded [here](https://adoptium.net/)! The installer will take care of everything else.
 
 ## Downloading the tool
 
