@@ -1,1 +1,1 @@
-TBA - Come back in the evening for this to be filled.
+[See here why it is currently not possible to fix this issue (SQLite Limitation).](https://github.com/mynttt/UpdateTool/issues/101#issuecomment-2727591575)
